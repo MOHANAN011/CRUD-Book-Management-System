@@ -29,5 +29,12 @@ Create a `Book` model with the following fields:
 8. Test all CRUD operations in the browser.
 
 **Expected Result:**
+![alt text](<Screenshot 2026-12-01 233611.png>)
+
+![alt text](<Screenshot 2026-12-01 233635.png>)
+
+![alt text](<Screenshot 2026-12-01 233720.png>)
+
+![alt text](<Screenshot 2026-12-01 233822.png>)
 
 A working Django MVT application that performs Create, Read, Update, and Delete operations on book records using Django ORM.
